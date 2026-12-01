@@ -1,0 +1,5 @@
+# Files Git should never save.
+.venv/
+__pycache__/
+*.log
+.env
